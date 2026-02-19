@@ -1,0 +1,22 @@
+# === Core Orchestration ===
+apache-airflow==2.9.3
+
+# === Providers (for SQLite, HTTP, etc.) ===
+apache-airflow-providers-sqlite==3.7.2
+apache-airflow-providers-http==4.6.0
+
+# === Data Processing ===
+pandas==2.2.3
+numpy==1.26.4
+
+# === Database & Utilities ===
+requests==2.31.0
+SQLAlchemy==2.0.25
+
+# === Logging & Date Utilities ===
+python-dateutil==2.8.2
+
+# === Optional (for local debugging & testing) ===
+pytest==8.1.1
+black==24.3.0
+flake8==7.0.0
